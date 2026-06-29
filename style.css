@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --color: #000000;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    background-image: url(img.png);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-color: rgba(0, 234, 255, 0.136);
+    box-shadow: 1px 0px 20px 5px black;
+    width: 56%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    height: 50vh;
+    flex-direction: column;
+    border-radius: 30px;
+}
+.tasksList{
+    overflow-y: auto;
+    height: 40vh;
+    
+}
+.tasksList::-webkit-scrollbar{
+    width: 1vw;
+}
+.tasksList::-webkit-scrollbar-thumb{
+    background-color: #0088ff92;
+    border-radius: 20px;
+
+}
+.tasksList::-webkit-scrollbar-track{
+    background-color: black;
+}
+
+.search{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    justify-content: space-between;
+}
+.search input{
+    outline: none;
+    border: none;
+    width: 95%;
+    height: 40px;
+    border-radius: 30px;
+    padding: 0px 10px;
+    color: black;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+.search .btnSearch{
+    color: white;
+    background-color:var(--color);
+    border: none;
+    width: 80px;
+    height: 40px;
+    border-radius:30px;
+    margin: 0;
+    font-size: 20px;
+    color: rgb(42, 93, 165);
+    border: 3px solid transparent;
+    transition: .5s;
+    cursor: pointer;
+
+}
+.search .btnSearch:hover{
+    border: 3px black solid;
+    background-color: transparent;
+    color:red;
+}
+.tasks{
+    display: none;
+    margin: 20px 0;
+    background-color: var(--color);
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 20px;
+}
+.tasks input{
+    width: 90%;
+    height: 40px;
+    padding: 0 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font:  normal bold 20px sans-serif;
+    color: rgb(0, 0, 0);
+}
+.tasks .btnDelete{
+    background-color: #0088ff92;
+    color: white;
+    border: none;
+    width: 60px;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: .3s;
+    cursor: pointer;
+}
+.tasks .btnDelete:hover{
+    transform: scale(1.1);
+    background-color: #0088ff4d;
+    color: rgb(255, 107, 107);
+}
